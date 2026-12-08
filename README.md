@@ -13,5 +13,5 @@ Each rudiment's `seq` is one token per grid slot, beats split by `|`:
 `R`/`L` tap, `>R` accent, `lR` flam, `llR` drag, `RR` two strokes in one slot, `R~` buzz, `-` rest.
 
 ## Deploy
-GitHub Pages from `main`, root folder. Open the Pages URL in Safari, then Share → Add to Home Screen.
+GitHub Pages: Settings → Pages → Source "GitHub Actions" (the workflow in .github/workflows/pages.yml deploys every push to main). "Deploy from a branch" with main / root also works. Open the Pages URL in Safari, then Share → Add to Home Screen.
 On iPhone, if you hear nothing, flip the ring/silent switch off.
